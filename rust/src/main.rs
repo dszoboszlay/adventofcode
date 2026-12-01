@@ -13,6 +13,7 @@ mod y2021;
 mod y2022;
 mod y2023;
 mod y2025;
+mod y2026;
 
 pub type Solver = fn(&String) -> String;
 pub type Day = (Option<Solver>, Option<Solver>);
@@ -25,6 +26,7 @@ fn main() {
         (2022, y2022::solvers()),
         (2023, y2023::solvers()),
         (2025, y2025::solvers()),
+        (2026, y2026::solvers()),
     ]);
 
     let measure_in_loop = env::var("NOLOOP").is_err();
